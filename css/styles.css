@@ -1,0 +1,33 @@
+body {
+  /* Gradient background colors that take up 100% of the screen height */
+  background: linear-gradient(to bottom, aqua, aquamarine);
+  min-height: 100vh;
+}
+#container {
+  /* Container centered and at 80% to avoid overflow*/
+  width: 80%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  /* Title heading centered */
+  text-align: center;
+}
+
+#div-list {
+  /* Checklist container is center-aligned while its text is aligned left */
+  margin-top: 20px;
+  text-align: left;
+  display: inline-block;
+}
+
+hr {
+  /* Changing horizontal line color to black */
+  border: 1px solid black;
+}
+
+#container img {
+  /* Shrinking image to 50% width to fit it nicely on screen */
+  width: 50%;
+}
